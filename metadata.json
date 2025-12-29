@@ -1,0 +1,5 @@
+{
+  "name": "Updated Dallas Home Calculator Suite",
+  "description": "A web application featuring a Down Payment Estimator and an Investment ROI Calculator for real estate analysis, with AI-powered scenario analysis using the Gemini API.",
+  "requestFramePermissions": []
+}
